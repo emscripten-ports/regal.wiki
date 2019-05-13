@@ -49,7 +49,4 @@ Then after [activating Emscripten](https://emscripten.org/docs/getting_started/d
 
     $ em++ src/*.cpp -lSDL -I/opt/regal/include -L/opt/regal/lib/linux -lRegal -lRegalGLU -s USE_REGAL=1
 
-Note here:
-
-   - Add `-s USE_REGAL=1` to fix linking issues like https://github.com/p3/regal/issues/160
-   - Remove `-s LEGACY_GL_EMULATION=1`
+Note here that we added `-s USE_REGAL=1` to fix linking issues like https://github.com/p3/regal/issues/160. Also that flag is incompatible with `-s LEGACY_GL_EMULATION=1`, if you need it try using `-s ERROR_ON_UNDEFINED_SYMBOLS=0` instead of `-s USE_REGAL=1`.
