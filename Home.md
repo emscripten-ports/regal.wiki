@@ -49,8 +49,8 @@ For Ubuntu the dependencies (including Emscripten dependencies) may be like:
 Then compile Regal:
 
     $ mkdir /opt/regal
-    $ curl -L https://github.com/emscripten-ports/regal/tarball/master | tar xz --strip-components=1 -C /opt/regal
-    $ cd /opt/regal
+    $ cd $_
+    $ curl -L https://github.com/emscripten-ports/regal/tarball/master | tar xz --strip-components=1
     $ make -f Makefile.regal
     $ make -f Makefile.glu
 
